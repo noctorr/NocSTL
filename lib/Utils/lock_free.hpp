@@ -1,6 +1,13 @@
 #ifndef STL_LOCK_FREE_HPP_
 #define STL_LOCK_FREE_HPP_
 
+#include <concepts>
+#include <atomic>
+#include <memory>
+#include <thread>
+#include <functional>
+#include <vector>
+
 namespace stl {
 template < std::regular_invocable Head_Invocable, std::regular_invocable Tail_Invocable >
 class ring_instruction_buffer final {
