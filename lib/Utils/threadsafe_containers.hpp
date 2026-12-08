@@ -1,3 +1,6 @@
+#ifndef THREADSAFE_CONTAINERS_HPP_
+#define THREADSAFE_CONTAINERS_HPP_
+
 #include <memory>
 #include <memory_resource>
 #include <utility>
@@ -622,3 +625,5 @@ namespace stl {
         }
     };
 }
+
+#endif
